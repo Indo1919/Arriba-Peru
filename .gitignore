@@ -1,0 +1,42 @@
+# macOS and editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Earlier image sizes the case study no longer references (it uses the -720/-1080, -824/-1236 and
+# arriba-tools / -600 files). Kept on disk, not published. Remove a line here if index.html uses that file again.
+cs/arriba-day.jpg
+cs/arriba-day-600.jpg
+cs/arriba-home.jpg
+cs/arriba-home-600.jpg
+cs/arriba-listen.jpg
+cs/arriba-listen-600.jpg
+cs/arriba-profile.jpg
+cs/arriba-profile-600.jpg
+cs/arriba-rights.jpg
+cs/arriba-rights-600.jpg
+cs/arriba-signup.jpg
+cs/arriba-signup-600.jpg
+cs/arriba-tour-count.jpg
+cs/arriba-tour-count-600.jpg
+cs/arriba-tour-exit.jpg
+cs/arriba-tour-exit-600.jpg
+cs/arriba-tour-gate.jpg
+cs/arriba-tour-gate-600.jpg
+cs/arriba-tour-job.jpg
+cs/arriba-tour-job-600.jpg
+cs/arriba-tour-lock.jpg
+cs/arriba-tour-lock-600.jpg
+cs/arriba-tour-sent.jpg
+cs/arriba-tour-sent-600.jpg
+cs/arriba-tour-situations.jpg
+cs/arriba-tour-situations-600.jpg
+cs/arriba-tour-slide.jpg
+cs/arriba-tour-slide-600.jpg
+cs/arriba-tour-wallet.jpg
+cs/arriba-tour-wallet-600.jpg
+cs/arriba-tour-whatsapp.jpg
+cs/arriba-tour-whatsapp-600.jpg
+cs/arriba-tour-yape.jpg
+cs/arriba-tour-yape-600.jpg
